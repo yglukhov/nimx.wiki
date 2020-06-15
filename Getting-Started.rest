@@ -3,11 +3,11 @@ Getting Started
 
 Prerequisites
 -------------
-Currently, nimx uses SDL2_ for all platforms except **web**, so make sure SDL2 is **installed and linkable**.
+Currently, nimx uses `SDL2 <https://www.libsdl.org/download-2.0.php>`_ for all platforms except **web**, so make sure SDL2 is **installed and linkable**.
 
 Install nimx
 ------------
-Nimx is a regular nimble_ package, so you could either install it or add it as a dependency to your project
+Nimx is a regular `nimble <https://github.com/nim-lang/nimble>`_ package, so you could either install it or add it as a dependency to your project
 
 .. code-block:: bash
    
@@ -51,6 +51,3 @@ The application should launch and look like this:
 
 .. image:: https://github.com/yglukhov/nimx/blob/master/doc/hello-world-app.png?raw=true
    :width: 40pt
-
-.. _SDL2: https://www.libsdl.org/download-2.0.php
-.. _nimble: https://github.com/nim-lang/nimble
