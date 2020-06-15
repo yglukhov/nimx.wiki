@@ -28,7 +28,8 @@ Targets:
 * else - Build for current desktop platform (Linux, MacOS, Windows)
 
 Examples:
-code-block:: bash
+
+.. code-block:: bash
    
    nake # Build and run for the current platform
    nake --norun # Build for the current platform
