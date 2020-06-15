@@ -4,4 +4,4 @@ Contents:
 
 * `Home <home>`_
 * `Getting Started <Getting-Started>`_
-* `What is nimx <What-is-Nimx>`_
+* `What is Nimx <What-is-Nimx>`_
