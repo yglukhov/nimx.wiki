@@ -8,7 +8,7 @@ Installing
 
 Usage
 -----
-::
+.. code-block:: nim
 
   import nimx / [window, layout, button, text_field]
   
@@ -21,3 +21,27 @@ Usage
         height == 30
         text: "Hello, world!"
 
+Running
+-------
+``nim c -r --threads:on <filename>.nim``
+
+Supported target platforms
+-------------------
+Nimx officially supports Linux, MacOS, Windows, Android, iOS, Javascript (with Nim JS backend) and Asm.js/WebAssembly (with Nim C backend and Emscripten_).
+
+Troubleshooting
+---------------
+Nimx is tested only against the latest devel version of Nim compiler. Before reporting any issues please verify that your Nim is as fresh as possible.
+
+Running nimx samples
+--------------------
+.. code-block:: bash
+   
+   git clone https://github.com/yglukhov/nimx
+   cd nimx
+   nimble install -dy
+   nake # Build and run on the current platform
+   # or
+   nake js # Build and run in the default web browser
+
+.. _Emscripten: http://emscripten.org/
