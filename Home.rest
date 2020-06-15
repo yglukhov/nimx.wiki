@@ -1,0 +1,23 @@
+Welcome to the nimx wiki!
+=========================
+Nimx is a package for the Nim programming language that allows for the creation of **fast**, **cross platform** GUI applications. It can compile to **native**,**webasm/asm.js**, and **mobile**.
+
+Installing
+----------
+``nimble install nimx``
+
+Usage
+-----
+::
+
+  import nimx / [window, layout, button, text_field]
+  
+  runApplication:
+    let w = newWindow(newRect(50,50,500,150))
+    w.makeLayout:
+      - Label:
+        center == super
+        width == 175
+        height == 30
+        text: "Hello, world!"
+
