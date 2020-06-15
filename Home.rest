@@ -1,6 +1,6 @@
 Welcome to the nimx wiki!
 =========================
-Nimx is a package for the Nim programming language that allows for the creation of **fast**, **cross platform** GUI applications. It can compile to **native**, **webasm/asm.js**, and **mobile**.
+Nimx is a package for the Nim programming language that allows for the creation of **fast**, **cross platform** GUI applications. It can compile to **native**, **WebAssembly/Asm.js**, and **mobile**.
 
 Installing
 ----------
