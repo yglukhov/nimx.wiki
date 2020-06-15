@@ -1,0 +1,6 @@
+Nimx Wiki
+=========
+Contents:
+
+* `Home <home>`_
+* `Getting Started <Getting-Started>`_
