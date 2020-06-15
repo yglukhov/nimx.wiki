@@ -71,3 +71,39 @@ Examples
       center == super.center
       width == 20
       height == 20
+
+* ``mySubView`` should be of size 20x20 and be centered within the mainView:
+
+.. code-block:: nim
+
+   mainView.makeLayout:
+    - View as mySubView:
+       center == super.center
+       width == 20
+       height == 20
+
+Note that there is a special word ``super`` in the above examples. This is a placeholder designating the superview of the currently defined view. There are other placeholders:
+
+* ``self`` - The currently defined view
+* ``prev`` - The previous sibiling of the currently defined view
+* ``next`` - The next sibining of the currently defined view
+
+Note that the pattern of ``something == super.something`` is pretty common, so there is a special case to make it shorter:
+
+.. code-block:: nim
+
+   mainView.makeLayout:
+    - View:
+       center == super
+
+This works because the left side of the constraint consists of exactly one identifier which is treated as the subject. When ``super``, ``self``, ``prev``, or ``next`` are met in the expression and it is not within the dot-expression, it is treated as a dot expression within the subject.
+
+If the left side of the expression is not a single identifier, then there is no subject and thus such a shortcut would not work:
+
+.. code-block:: nim
+
+   mainView.makeLayout:
+      - View:
+         width + 20 == super # Will not compile
+         width + 20 == super.width # Will compile
+         width == super - 20 # Will compile
